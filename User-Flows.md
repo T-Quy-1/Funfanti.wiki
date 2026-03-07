@@ -11,7 +11,7 @@ The question appears when the user has already selected a set of questions, and 
 # Add a new question set
 
 <p align="center">
-<img width="1283" height="854" alt="add-a-new-set" src="https://github.com/user-attachments/assets/48c66736-8207-4dea-82e2-1e7c33835238" />
+<img width="1027" height="684" alt="add-a-new-set" src="https://github.com/user-attachments/assets/bac21b74-7554-4b89-b140-5e9749438fd9" />
 </p>
 
 A question set added by a user has a name and a list of questions. A question has multiple options and only one correct answer, and the user can add further explanation. During creation time, the user can go back to the home screen any time if they do not want to continue the process. Once finished, the question set can be used for questioning in the quiz mode.
