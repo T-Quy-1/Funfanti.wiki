@@ -1,11 +1,13 @@
-You can always use the "Pages" UI control above this sidebar ☝ to navigate around all pages alphabetically (even pages not in this sidebar), to navigate the outline for each page, or for a search box.
+You can always use the "Pages" UI control above this sidebar ☝️ to navigate around all pages alphabetically (even pages not in this sidebar), to navigate the outline for each page, or for a search box.
 
 ## Getting Started
-### [[ Home | Home ]]
-### [[ Product Details | Project Overview]]
+- [[Home]]
+- [[Project Overview|Product Details]]
+
 ## Product Strategy
-### [[Market Research]]
-### [[Business Canva]]
+- [[Market Research]]
+- [[Business Model Canvas]]
+
 ## Design & Development
-### [[MVP Features]]
-### [[User Flows | User Flows]]
+- [[MVP Features]]
+- [[User Flows]]
