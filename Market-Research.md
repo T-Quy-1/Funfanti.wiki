@@ -4,16 +4,17 @@
 - **Trivia Crack:** A trivia game. While it doesn't use the lock-screen mechanic, it provides great in-app experience: ticking timer, polished visuals, sound effects, explanations, and a fun, competitive loop.
 - **Quizlet:** The hub of user-generated flashcards and quizzes. It allows users to create, share, and study custom sets on any topic. It lacks the passive lock-screen feature but dominates the "create and share" market.
 - **Factverse:** Apps that deliver small pieces of daily knowledge and trivia. Instead of a hard lockscreen overlay, they use rich push notifications and interactive home screen widgets to give users a quick bit knowledge when they look at their phones.
+- **Kahoot!:** The industry standard for gamified, user generated quizzes, primarily designed for group-based events (classrooms, meetings). It shares similar features in its use of timers, colorful visuals, and community created content, but requires active coordination rather than serving as a personal micro habit, passive learning.
 
 ## Detailed Comparison
 
-| **Feature/Metric**         | **Funfanti**                      | **WordBit**           | **LockQuiz**             | **Trivia Crack**       | **Quizlet**            | **Factverse**           |
-| -------------------------- | --------------------------------- | --------------------- | ------------------------ | ---------------------- | ---------------------- | ----------------------- |
-| **Core Mechanic**          | Unlock trigger + In-app modes     | Unlock screen overlay | Hard lock until answered | In-app gaming          | In-app studying        | Widgets / Notifications |
-| **Content Focus**          | Diverse / Custom                  | Language / Vocab      | Math & Logic             | General Trivia         | Academic / Custom      | Random Facts            |
-| **User Generated Content** | **Yes**          | No                    | No                       | **Yes**  | **Yes** | No                      |
-| **Gamification & Polish**  | **High** (Effects, sounds, timer) | Low                   | Low                      | **High**               | Medium                 | Medium                  |
-| **Lock Screen Feature**    | **Yes**                           | **Yes**               | **Yes**                  | No                     | No                     | Partial (Widgets)       |
+| **Feature/Metric** | **Funfanti** | **WordBit** | **LockQuiz** | **Trivia Crack** | **Quizlet** | **Factverse** | **Kahoot!** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Core Mechanic** | Unlock trigger, In-app modes | Unlock screen overlay | Hard lock until answered | In-app gaming | In-app studying | Widgets / Notifications | In-app, Multiplayer  |
+| **Content Focus** | Diverse / Custom | Language / Vocab | Math & Logic | General Trivia | Academic / Custom | Random Facts | Diverse / Custom |
+| **User Generated Content**| **Yes** | No | No | **Yes** | **Yes** | No | **Yes** |
+| **Gamification & Polish** | **High** (Effects, sounds, timer)| Low | Low | **High** | Medium | Medium | **High** |
+| **Lock Screen Feature** | **Yes** | **Yes** | **Yes** | No | No | Partial (Widgets) | No |
 ## Insights & Opportunity
 ### **Market Insights** 
 Looking across the current landscape, a few distinct trends and realities stand out:
@@ -24,7 +25,7 @@ Looking across the current landscape, a few distinct trends and realities stand 
     
 - **User Generated Content:** Apps like Quizlet prove that allowing users to create and share their own content scales great and helps build strong community, but most of these platforms haven't explored the path to passive, lock-screen engagement.
     
-- **OS Architecture Limitations:** The "lock screen overlay" is a natively supported feature on Android but strictly prohibited on iOS, meaning any product entering this space must have a dual-strategy approach to UI/UX.
+- **OS Architecture Limitations:** Some features like lock screen overlay is a natively supported feature on Android but prohibited on iOS, meaning any product entering this space must have a dual-strategy approach to UI/UX.
 
 ---
 
