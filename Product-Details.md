@@ -4,7 +4,7 @@
 **Funfanti**
 
 ## Slogan
-**Fun and Facts**
+**Fun and Facts!**
 
 ## Purpose
 Funfanti is a mobile application designed to help users learn, remember information, and engage in short moments of meaningful interaction through quick multiple-choice questions. The app transforms brief smartphone usage moments into opportunities for light entertainment, self-reminding, and micro-learning.
