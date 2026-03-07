@@ -14,8 +14,9 @@
 | **User Generated Content** | **Yes**          | No                    | No                       | **Yes**  | **Yes** | No                      |
 | **Gamification & Polish**  | **High** (Effects, sounds, timer) | Low                   | Low                      | **High**               | Medium                 | Medium                  |
 | **Lock Screen Feature**    | **Yes**                           | **Yes**               | **Yes**                  | No                     | No                     | Partial (Widgets)       |
-## Gaps & Opportunity
- **Market Insights** Looking across the current landscape, a few distinct trends and realities stand out:
+## Insights & Opportunity
+### **Market Insights** 
+Looking across the current landscape, a few distinct trends and realities stand out:
 
 - **Habit vs. Enjoyment:** Apps that successfully hijack the lock screen (like WordBit) are fantastic for building daily habits, but they are generally viewed by users as a "chore." Conversely, highly enjoyable apps (like Trivia Crack) require the user to actively decide to open them, which often leads to drop-off over time.
     
@@ -25,20 +26,22 @@
     
 - **OS Architecture Limitations:** The "lock screen overlay" is a natively supported feature on Android but strictly prohibited on iOS, meaning any product entering this space must have a dual-strategy approach to UI/UX.
 
+---
 
-**Gaps & Opportunities** Based on these insights, Funfanti is positioned to take advantages on several clear market gaps:
-#### **Gamification**
-- **The Gap:** Existing unlock-to-learn apps lack polish, sound design, and the excitement of casual gaming. Making it boring and struggle to keep user retention.
-- **Solution:** By introducing good looking UI, sound effects, and a 10–15 second ticking timer, we can transforms the boring act of unlocking a phone into an engaging, gamified interaction.
-        
-#### **User Generated Content**
-- **The Gap:** Lock-screen apps are currently locked to specific, developer-provided topics.
-- **Solution:** Implementing a create & sharing feature helps the app covers a wider and more unique ranges of quizzes and topics.
-        
-#### **Frictionless Engagement**
-- **The Gap:** Hard lock-screen barriers cause high user frustration and app deletion when users are in a rush.
-- **Solution:** Offering a soft, optional overlay with quick "Skip" options combined with dedicated in-app modes ensures users retain the habit building trigger without causing frustration to the user.
-        
-#### **Cross-Platform Design**
-- **The Gap:** Many Android-first lock-screen apps fail to capture the iOS market because they cannot replicate the exact same feature.
-- **Solution:** Add custom support for both platforms, ensuring the same quality.
+### **Gaps & Opportunities** 
+Based on these insights, Funfanti is positioned to take advantages on several clear market gaps:
+* **Gamification**
+  * **The Gap:** Existing unlock-to-learn apps lack polish, sound design, and the excitement of casual gaming. Making it boring and struggle to keep user retention.
+  * **Solution:** By introducing good looking UI, sound effects, and a 10–15 second ticking timer, we can transforms the boring act of unlocking a phone into an engaging, gamified interaction.
+
+* **User Generated Content**
+  * **The Gap:** Lock-screen apps are currently locked to specific, developer-provided topics.
+  * **Solution:** Implementing a create & sharing feature helps the app covers a wider and more unique ranges of quizzes and topics.
+
+* **Frictionless Engagement**
+  * **The Gap:** Hard lock-screen barriers cause high user frustration and app deletion when users are in a rush.
+  * **Solution:** Offering a soft, optional overlay with quick "Skip" options combined with dedicated in-app modes ensures users retain the habit building trigger without causing frustration to the user.
+
+* **Cross-Platform Design**
+  * **The Gap:** Many Android-first lock-screen apps fail to capture the iOS market because they cannot replicate the exact same feature.
+  * **Solution:** Add custom support for both platforms, ensuring the same quality.
