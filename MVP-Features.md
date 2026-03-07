@@ -9,7 +9,10 @@ Features with **high impact and low or moderate effort** are prioritized for the
 
 ---
 
+
 # Impact–Effort Matrix
+<img width="3224" height="2862" alt="Impact Effort Matrix" src="https://github.com/user-attachments/assets/3f282248-4f7d-4231-878f-5988eeb9f641" />
+
 
 | Feature                             | Impact | Effort | Priority | Included in MVP |
 | ----------------------------------- | ------ | ------ | -------- | --------------- |
