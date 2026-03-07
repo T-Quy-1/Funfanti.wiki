@@ -42,7 +42,7 @@ This feature allows the application to display a short quiz question when the us
 
 Without this feature, the application would function like a typical quiz app and lose its unique concept.
 
-## [[2. Answer Quiz Question|User Flows- Answer Questions]]
+## [[2. Answer Quiz Question|User Flows#answer-questions]]
 
 Users can answer multiple-choice questions directly within the quick interaction interface. This is the main user action in the application.
 
