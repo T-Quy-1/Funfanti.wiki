@@ -62,7 +62,7 @@ Instant feedback ensures that even short interactions feel complete and satisfyi
 
 The application includes a number of pre-made quiz sets organized by topic. This ensures that users can start using the application immediately after installation without needing to create their own content.
 
-## 6. Topic Selection
+## [[6. Topic Selection|User Flows#select-topics]]
 
 This feature allows users to browse and select specific categories or subjects they are interested in from the available question library.
 
