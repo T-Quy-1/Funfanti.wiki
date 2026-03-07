@@ -36,13 +36,13 @@ Based on these insights, Funfanti is to take advantages on several market gaps:
   * **Solution:** By introducing good looking UI, sound effects, and a 10-15 second ticking timer, we can transforms the boring act of unlocking a phone into an engaging, gamified interaction.
 
 * **User Generated Content**
-  * **The Gap:** Lock-screen apps are currently locked to specific, developer-provided topics.
+  * **The Gap:** Lockscreen apps are currently locked to specific, developer provided topics.
   * **Solution:** Implementing a create & sharing feature helps the app covers a wider and more unique ranges of quizzes and topics.
 
 * **Frictionless Engagement**
-  * **The Gap:** Hard lock-screen barriers cause high user frustration and app deletion when users are in a rush.
+  * **The Gap:** Hard lockscreen barriers cause high user frustration and app deletion when users are in a rush.
   * **Solution:** Offering a soft, optional overlay with quick "Skip" options combined with dedicated in-app modes ensures users retain the habit building trigger without causing frustration to the user.
 
 * **Cross-Platform Design**
-  * **The Gap:** Many Android-first lock-screen apps fail to capture the iOS market because they cannot replicate the exact same feature.
+  * **The Gap:** Many Android-first lockscreen apps fail to capture the iOS market because they cannot replicate the exact same feature.
   * **Solution:** Add custom support for both platforms, ensuring the same quality.
