@@ -1,5 +1,3 @@
-# MVP Features
-
 The MVP (Minimum Viable Product) represents the smallest version of Funfanti that still demonstrates the core value of the application. The goal of the MVP is to validate the main concept of the product: delivering short, engaging quiz interactions that can be completed in around a short period of time during everyday phone usage.
 
 To determine which features should be included in the first release, all candidate features were evaluated using an **Impact - Effort Matrix**. This method helps our development team prioritize features based on two criteria:
