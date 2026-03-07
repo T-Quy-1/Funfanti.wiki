@@ -10,7 +10,7 @@ This wiki presents the core information of the project, including product detail
 
 ## Quick Navigation
 
-- [[Product Details]]
+- [[Project Overview | Product Details]]
 - [[Market Research]]
 - [[Business Model Canvas]]
 - [[MVP Features]]
