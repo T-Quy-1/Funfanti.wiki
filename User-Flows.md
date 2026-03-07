@@ -1,6 +1,6 @@
 Currently, the actions listed on this page are ones defined for the MVP.
 
-# Select Topics
+# [[Select Topics | MVP Features]]
 
 <p align="center">
 <img width="958" height="61" alt="choose-topic" src="https://github.com/user-attachments/assets/e9acd5d7-1948-4670-9c0c-cba5324a6f1a" />
