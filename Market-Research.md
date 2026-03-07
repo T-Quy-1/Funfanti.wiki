@@ -10,7 +10,7 @@
 
 | **Feature/Metric** | **Funfanti** | **WordBit** | **LockQuiz** | **Trivia Crack** | **Quizlet** | **Factverse** | **Kahoot!** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Core Mechanic** | Unlock trigger, In-app modes | Unlock screen overlay | Hard lock until answered | In-app gaming | In-app studying | Widgets / Notifications | In-app, Multiplayer  |
+| **Core Mechanic** | Unlock trigger, In-app modes | Unlock screen overlay | Hard screen lock until answered | In-app gaming | In-app studying | Widgets / Notifications | In-app, Multiplayer  |
 | **Content Focus** | Diverse / Custom | Language / Vocab | Math & Logic | General Trivia | Academic / Custom | Random Facts | Diverse / Custom |
 | **User Generated Content**| **Yes** | No | No | **Yes** | **Yes** | No | **Yes** |
 | **Gamification & Polish** | **High** (Effects, sounds, timer)| Low | Low | **High** | Medium | Medium | **High** |
