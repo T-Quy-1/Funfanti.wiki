@@ -39,7 +39,7 @@ Based on these insights, Funfanti is to take advantages on several market gaps:
   * **The Gap:** Lockscreen apps are currently locked to specific, developer provided topics.
   * **Solution:** Implementing a create & sharing feature helps the app covers a wider and more unique ranges of quizzes and topics.
 
-* **Frictionless Engagement**
+* **Smooth Engagement**
   * **The Gap:** Hard lockscreen barriers cause high user frustration and app deletion when users are in a rush.
   * **Solution:** Offering a soft, optional overlay with quick "Skip" options combined with dedicated in-app modes ensures users retain the habit building trigger without causing frustration to the user.
 
