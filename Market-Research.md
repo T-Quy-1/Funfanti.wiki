@@ -33,7 +33,7 @@ Looking across the current landscape, a few distinct trends and realities stand 
 Based on these insights, Funfanti is to take advantages on several market gaps:
 * **Gamification**
   * **The Gap:** Existing unlock-to-learn apps lack polish, sound design, and the excitement of casual gaming. Making it boring and struggle to keep user retention.
-  * **Solution:** By introducing good looking UI, sound effects, and a 10–15 second ticking timer, we can transforms the boring act of unlocking a phone into an engaging, gamified interaction.
+  * **Solution:** By introducing good looking UI, sound effects, and a 10-15 second ticking timer, we can transforms the boring act of unlocking a phone into an engaging, gamified interaction.
 
 * **User Generated Content**
   * **The Gap:** Lock-screen apps are currently locked to specific, developer-provided topics.
