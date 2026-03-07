@@ -19,7 +19,7 @@
 ### **Market Insights** 
 Looking across the current landscape, a few distinct trends and realities stand out:
 
-- **Habit vs. Enjoyment:** Apps that successfully utilize the lock screen (like WordBit) are fantastic for building daily habits, but they are generally viewed by users as a "chore." Conversely, highly enjoyable apps (like Trivia Crack) require the user to actively decide to open them, which often leads to drop-off over time.
+- **Habit & Enjoyment:** Apps that successfully utilize the lock screen (like WordBit) are great for building daily habits, but they are generally plain and boring, they end up being viewed by users as a "chore." Conversely, highly enjoyable apps (like Trivia Crack) require the user to actively decide to open them, which often leads to drop-off over time.
     
 - **Rigid Niches:** The current lock-screen education market is heavily dispersed. Users are forced to download one app for language, another for math,.. etc. There is a lack of a unified platform.
     
