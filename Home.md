@@ -12,7 +12,7 @@ This wiki presents the core information of the project, including product detail
 
 - [[Product Details]]
 - [[Market Research]]
-- [[Business Canva]]
+- [[Business Model Canvas]]
 - [[MVP Features]]
 - [[User Flows]]
 
