@@ -1,4 +1,4 @@
-Currently, the actions listed on this page are ones defined for the MVP.
+Currently, the actions listed on this page are ones defined for the MVP. For more information about MVP features and future releases, visit [[MVP Features]]
 
 # [[Select Topics | MVP-Features#2-answer-quiz-question]]
 
