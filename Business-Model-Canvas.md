@@ -1,5 +1,3 @@
-# Business Model Canvas
-
 The canvas below maps out how Funfanti creates, delivers, and captures value — organized across three layers: **Idea** (what the problem and solution are), **Sell** (how we differentiate and who we serve), and **Business Model** (how we reach users and sustain the product).
 
 * Visual reference - [Funfanti – Business Model Canvas (Figma)](https://www.figma.com/board/HutZfcXgxj7zoOGcdhxPek/FunFanti---Business-Model-Canvas?node-id=0-1&t=71vROEAJVDTjIKCb-1) 
