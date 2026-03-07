@@ -1,4 +1,4 @@
-Currently, the actions listed on this page are ones defined for the MVP. For more information about MVP features and future releases, visit [[MVP Features]]
+This page outlines the user flow diagrams for our two core MVP features. The actions detailed below are strictly scoped to the MVP release. For more information about MVP features and future releases, visit [[MVP Features]]
 
 # [[Select Topics | MVP-Features#6-topic-selection]]
 
