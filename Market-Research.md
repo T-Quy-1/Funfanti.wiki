@@ -27,18 +27,18 @@
 
 
 **Gaps & Opportunities** Based on these insights, Funfanti is positioned to take advantages on several clear market gaps:
-- **Opportunity 1: Gamification**
-    - **The Gap:** Existing unlock-to-learn apps lack polish, sound design, and the excitement of casual gaming. Making it boring and struggle to keep user retention.
-    - **Solution:** By introducing good looking UI, sound effects, and a 10–15 second ticking timer, we can transforms the boring act of unlocking a phone into an engaging, gamified interaction.
+#### **Gamification**
+- **The Gap:** Existing unlock-to-learn apps lack polish, sound design, and the excitement of casual gaming. Making it boring and struggle to keep user retention.
+- **Solution:** By introducing good looking UI, sound effects, and a 10–15 second ticking timer, we can transforms the boring act of unlocking a phone into an engaging, gamified interaction.
         
-- **Opportunity 2: User Generated Content**
-    - **The Gap:** Lock-screen apps are currently locked to specific, developer-provided topics.
-    - **Solution:** Implementing a create & sharing feature helps the app covers a wider and more unique ranges of quizzes and topics.
+#### **User Generated Content**
+- **The Gap:** Lock-screen apps are currently locked to specific, developer-provided topics.
+- **Solution:** Implementing a create & sharing feature helps the app covers a wider and more unique ranges of quizzes and topics.
         
-- **Opportunity 3: Frictionless Engagement**
-    - **The Gap:** Hard lock-screen barriers cause high user frustration and app deletion when users are in a rush.
-    - **Solution:** Offering a soft, optional overlay with quick "Skip" options combined with dedicated in-app modes ensures users retain the habit building trigger without causing frustration to the user.
+#### **Frictionless Engagement**
+- **The Gap:** Hard lock-screen barriers cause high user frustration and app deletion when users are in a rush.
+- **Solution:** Offering a soft, optional overlay with quick "Skip" options combined with dedicated in-app modes ensures users retain the habit building trigger without causing frustration to the user.
         
-- **Opportunity 4: Cross-Platform Design**
-    - **The Gap:** Many Android-first lock-screen apps fail to capture the iOS market because they cannot replicate the exact same feature.
-    - **Solution:** Add custom support for both platforms, ensuring the same quality.
+#### **Cross-Platform Design**
+- **The Gap:** Many Android-first lock-screen apps fail to capture the iOS market because they cannot replicate the exact same feature.
+- **Solution:** Add custom support for both platforms, ensuring the same quality.
