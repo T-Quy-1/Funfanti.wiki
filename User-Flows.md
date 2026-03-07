@@ -1,6 +1,6 @@
 Currently, the actions listed on this page are ones defined for the MVP.
 
-# [[Select Topics | MVP Features]]
+# [[Select Topics | MVP-Features#2-answer-quiz-question]]
 
 <p align="center">
 <img width="958" height="61" alt="choose-topic" src="https://github.com/user-attachments/assets/e9acd5d7-1948-4670-9c0c-cba5324a6f1a" />
@@ -8,7 +8,7 @@ Currently, the actions listed on this page are ones defined for the MVP.
 
 This step is for first-time users. When they open the app, they will get the onboarding pages. After that, they can select one or many topics that they are interested in. For each topic, there is a pre-installed list of questions. Once they confirm the selected topics, these questions will be automatically added, and the user can start working on the quizzes.
 
-# Answer Questions
+# [[Answer Questions | MVP-Features#2-answer-quiz-question]]
 
 <p align="center">
 <img width="634" height="691" alt="answer-question" src="https://github.com/user-attachments/assets/eba419ca-67cc-4883-a1f1-7616f2b2e396" />
