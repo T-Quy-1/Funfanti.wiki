@@ -1,6 +1,6 @@
 # Welcome to the Funfanti Wiki
 
-## Project Overview
+## Overview
 Funfanti is a mobile application designed to seamlessly integrate puzzles, trivia, and micro-learning into a user's daily routine. The core objective is to turn the frequent action of checking a smartphone into an opportunity for engagement and discovery. By presenting quick, 10–15 second multiple-choice questions upon device wake or unlock, Funfanti delivers bite-sized entertainment and knowledge. Users also have the option to open the application directly to access standard quiz modes and explore a wide variety of topics at their own pace.
 
 ## Core Features
