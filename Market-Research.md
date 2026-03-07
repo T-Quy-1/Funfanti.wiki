@@ -1,10 +1,10 @@
 ## Existing competitor
 - **WordBit:** A highly successful micro-learning app that displays a vocabulary word or a quick language quiz every time the user unlocks their Android phone. It is highly effective for habit building but strictly limited to language learning.
 - **LockQuiz:** An app that replaces the smartphone lock screen with math, logic, and calculation problems. Users must solve the question to unlock their phone. It's very simple and lacks visual polish.
-- **Trivia Crack:** A trivia game. While it doesn't use the lock-screen mechanic, it provides great in-app experience: ticking timer, polished visuals, sound effects, explanations, and a fun, competitive loop.
-- **Quizlet:** The hub of user-generated flashcards and quizzes. It allows users to create, share, and study custom sets on any topic. It lacks the passive lock-screen feature but dominates the "create and share" market.
+- **Trivia Crack:** A trivia game. While it doesn't use the lockscreen mechanic, it provides great in-app experience: ticking timer, polished visuals, sound effects, explanations, and a fun, competitive loop.
+- **Quizlet:** The hub of user-generated flashcards and quizzes. It allows users to create, share, and study custom sets on any topic. It lacks the passive lockscreen feature but dominates the "create and share" market.
 - **Factverse:** Apps that deliver small pieces of daily knowledge and trivia. Instead of a hard lockscreen overlay, they use rich push notifications and interactive home screen widgets to give users a quick bit knowledge when they look at their phones.
-- **Kahoot!:** The industry standard for gamified, user generated quizzes, primarily designed for group-based events (classrooms, meetings). It shares similar features in its use of timers, colorful visuals, and community created content, but requires active coordination rather than serving as a personal micro habit, passive learning.
+- **Kahoot!:** The industry standard for gamified, user generated quizzes, primarily designed for group based events (classrooms, meetings). It shares similar features in its use of timers, colorful visuals, and community created content, but requires active coordination rather than serving as a personal micro habit, passive learning.
 
 ## Detailed Comparison
 
