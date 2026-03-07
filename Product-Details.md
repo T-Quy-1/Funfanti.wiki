@@ -1,10 +1,14 @@
 # Product Overview
 
-## Product Name
-**Funfanti**
+<div align="center">
 
-## Slogan
-**Fun and Facts!**
+  <h2>Product Name</h2>
+  <h1><strong>Funfanti</strong></h1>
+
+  <h2>Slogan</h2>
+  <p><em><strong>✨ Fun and Facts! ✨</strong></em></p>
+
+</div>
 
 ## Purpose
 Funfanti is a mobile application designed to help users learn, remember information, and engage in short moments of meaningful interaction through quick multiple-choice questions. The app transforms brief smartphone usage moments into opportunities for light entertainment, self-reminding, and micro-learning.
