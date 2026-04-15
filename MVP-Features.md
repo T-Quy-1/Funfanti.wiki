@@ -38,7 +38,7 @@ Based on the Impact–Effort analysis, the following features were selected for 
 
 ## 1. Quick Question Pop-up
 
-This feature allows the application to display a short quiz question when the user interacts with their phone or at configured moments. This mechanism represents the core identity of Funfanti, as it transforms short moments of phone usage into quick learning opportunities.
+This feature allows the application to display a short quiz question when the user interacts with their phone. This mechanism represents the core identity of Funfanti, as it transforms short moments of phone usage into quick learning opportunities.
 
 Without this feature, the application would function like a typical quiz app and lose its unique concept.
 
